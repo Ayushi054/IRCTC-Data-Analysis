@@ -2,7 +2,8 @@
 
 Practice dashboard for train booking analysis: bookings, revenue, users, trains, occupancy, routes and booking channels.
 
-![Dashboard](screenshot.png)
+![Dashboard]<img width="1297" height="730" alt="image" src="https://github.com/user-attachments/assets/f8284445-3dd5-4309-861a-e9de802f0876" />
+
 
 ## Key Insights
 1. Reserved bookings brought 67.2% of revenue; Tatkal and Premium Tatkal together brought 32.8% from about 27% of bookings, because their average booking value is higher (Premium Tatkal ~Rs 3,556 vs Reserved ~Rs 2,456).
